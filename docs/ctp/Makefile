@@ -76,7 +76,7 @@ include ../common/docs.mk
 .PHONY: norm-rules
 
 # The ISA manual release whose normative rules the CTP uses. Renovate updates it.
-NORM_RULES_RELEASE := riscv-isa-release-bbc8ddc-2026-12-02
+NORM_RULES_RELEASE := riscv-isa-release-4e79be8-2026-12-07
 NORM_RULES_JSON := $(BUILD_DIR)/norm-rules.json
 
 # The Makefile sets the release, so a new release downloads the file again.
